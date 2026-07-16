@@ -1,0 +1,7 @@
+{
+  "id": "claude-banana-crab",
+  "displayName": "Claude Banana Crab",
+  "description": "A very simple Claude-like blocky crab pet holding a banana.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp"
+}
